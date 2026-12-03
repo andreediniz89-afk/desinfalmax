@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Protocolo Desinflama 7X: e-book com cardápio de 30 dias, treino e checklist</title>
+<meta name="description" content="E-book em PDF com 7 pilares para quem vive cansado e inchado: cardápio de 30 dias com comida de mercado, treino, sono, hidratação e checklist. R$ 29,90.">
+<meta property="og:title" content="Protocolo Desinflama 7X">
+<meta property="og:description" content="O passo a passo de 30 dias para ter mais disposição e entrar em 2027 com outra rotina. R$ 29,90.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/pag-capa.jpg">
+<meta name="theme-color" content="#0A3B2C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230A3B2C'/%3E%3Ctext x='50' y='68' font-size='56' font-weight='800' text-anchor='middle' fill='%23FF6B00' font-family='Arial'%3E7X%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/FiraSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+
+<!--
+  ============ ANTES DE PUBLICAR ============
+  1) Link de checkout da Cakto já configurado em CHECKOUT_URL (no <script> no fim do arquivo) e nos botões.
+  2) Cole aqui o seu Pixel (Meta/TikTok/Google) e/ou o script da UTMify.
+  3) Troque os links de Termos, Privacidade e o e-mail de contato no rodapé.
+-->
+
+<style>
+@font-face{font-family:"Anton";src:url("fonts/Anton-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-SemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Fira Sans";src:url("fonts/FiraSans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{
+  --green:#0A3B2C; --green-2:#0F5A43; --green-dark:#06271D;
+  --mint:#E8F2EC; --ink:#10201A; --muted:#4D6058; --line:#CFDDD4;
+  --orange:#FF6B00; --orange-hover:#FF8126; --white:#fff;
+  --display:"Anton","Arial Narrow",Impact,sans-serif;
+  --body:"Fira Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;font-synthesis:none}
+body{font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.55;font-size:1.0625rem;overflow-x:hidden;padding-bottom:84px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,1040px);margin-inline:auto}
+section{padding-block:clamp(3.5rem,9vw,6rem)}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:.98;letter-spacing:.005em}
+h2{font-size:clamp(2.2rem,7vw,3.6rem);text-transform:uppercase;color:var(--green)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:60ch;margin-top:1rem}
+
+/* botão */
+.cta{display:flex;align-items:center;justify-content:center;gap:.6rem;background:var(--orange);color:var(--green-dark);font-family:var(--display);font-weight:800;text-transform:uppercase;text-decoration:none;font-size:clamp(1.35rem,5vw,1.7rem);line-height:1.05;letter-spacing:.01em;padding:1.1rem 1.5rem;border-radius:6px;text-align:center;box-shadow:0 6px 0 #B84A00;transition:transform .12s,box-shadow .12s,background .12s}
+.cta:hover{background:var(--orange-hover)}
+.cta:active{transform:translateY(4px);box-shadow:0 2px 0 #B84A00}
+.micro{font-size:.9rem;margin-top:.9rem}
+.cta{text-wrap:balance}
+
+/* topo */
+.topbar{background:var(--green-dark);color:#DDEBE3;text-align:center;font-size:.9rem;padding:.6rem 1rem;font-weight:500}
+.topbar strong{color:var(--white)}
+
+/* hero */
+.hero{background:var(--green);color:var(--white);padding-block:clamp(1.6rem,6vw,4.5rem) clamp(3rem,7vw,5rem);overflow:hidden}
+.hero .grid{display:grid;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(3.3rem,15.5vw,7rem);text-transform:uppercase;line-height:.95;color:var(--white);letter-spacing:.01em}
+.hero h1 span{display:block}
+.hero .sub{font-size:clamp(1.05rem,3.4vw,1.25rem);margin-top:1.1rem;max-width:34em;color:#E6F1EA}
+.hero .sub b{color:var(--white)}
+.ticks{list-style:none;margin:1.4rem 0 1.8rem;display:grid;gap:.55rem}
+.ticks li{display:flex;gap:.7rem;align-items:flex-start;font-weight:500}
+.ticks svg{flex:none;margin-top:.28rem}
+.price-line{display:flex;align-items:baseline;gap:.8rem;margin:1.3rem 0 .9rem;flex-wrap:wrap}
+.price-line .now{font-family:var(--display);font-weight:800;font-size:3.2rem;line-height:1;color:var(--orange)}
+.price-line .tag{font-size:.95rem;color:#CFE3D8}
+.hero .micro{color:#CFE3D8}
+.book{justify-self:center;width:min(78%,360px);position:relative}
+.book img{border-radius:4px;box-shadow:0 30px 60px -18px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.08);transform:rotate(2.5deg)}
+.book .badge{position:absolute;right:-6%;bottom:8%;background:var(--orange);color:var(--green-dark);font-family:var(--display);font-weight:800;font-size:1.35rem;line-height:1;padding:.7rem .9rem;border-radius:4px;transform:rotate(-6deg);text-transform:uppercase;text-align:center}
+.book .badge small{display:block;font-size:.8rem;letter-spacing:.03em}
+@media (min-width:860px){
+  .hero .grid{grid-template-columns:1.25fr .75fr;gap:3rem}
+  .book{width:100%}
+  .cta{display:inline-flex;padding-inline:2.4rem}
+}
+
+/* faixa de fatos */
+.facts{background:var(--orange);color:var(--green-dark);padding-block:1.1rem}
+.facts ul{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem 1rem;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.25rem;line-height:1.05;text-align:center}
+@media (min-width:760px){.facts ul{grid-template-columns:repeat(4,1fr);font-size:1.5rem}}
+
+/* para você */
+.for-you{background:var(--white)}
+.pain{list-style:none;margin-top:2rem;border-top:2px solid var(--ink)}
+.pain li{padding:1.1rem 0;border-bottom:1px solid var(--line);font-size:1.2rem;font-weight:500;display:flex;gap:1rem}
+.pain li::before{content:"";flex:none;width:.7rem;height:.7rem;margin-top:.6rem;background:var(--orange)}
+.turn{margin-top:2rem;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(1.8rem,5.5vw,2.6rem);line-height:1;color:var(--green)}
+
+/* pilares */
+.pillars{background:var(--mint)}
+.pl{list-style:none;margin-top:2.2rem;counter-reset:p;border-top:2px solid var(--green)}
+.pl li{counter-increment:p;display:grid;grid-template-columns:3.2rem 1fr;gap:.2rem 1rem;padding:1.2rem 0;border-bottom:1px solid var(--line)}
+.pl li::before{content:counter(p);grid-row:span 2;font-family:var(--display);font-weight:800;font-size:2.6rem;line-height:.9;color:var(--orange)}
+.pl h3{font-size:1.65rem;color:var(--green);text-transform:uppercase}
+.pl p{color:var(--muted);max-width:62ch}
+.pl li.bonus::before{content:"+"}
+.pl li.bonus h3{color:var(--ink)}
+@media (min-width:760px){.pl li{grid-template-columns:4.5rem 16rem 1fr;align-items:baseline}.pl li::before{grid-row:auto;font-size:3.2rem}.pl p{grid-column:3}}
+
+/* cardápio */
+.menu{background:var(--white)}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:2rem}
+.mosaic img{aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:4px}
+@media (min-width:760px){.mosaic{grid-template-columns:repeat(4,1fr)}}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.chips li{background:var(--mint);color:var(--green);font-weight:600;padding:.4rem .8rem;border-radius:99px;font-size:.98rem}
+
+/* prévia */
+.preview{background:var(--green);color:var(--white)}
+.preview h2{color:var(--white)}
+.preview .lead{color:#CFE3D8}
+.pages{display:grid;grid-auto-flow:column;grid-auto-columns:68%;gap:1rem;margin-top:2rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1rem;-webkit-overflow-scrolling:touch}
+.pages figure{scroll-snap-align:start}
+.pages img{border-radius:4px;box-shadow:0 16px 36px -14px rgba(0,0,0,.6)}
+.pages figcaption{font-size:.95rem;margin-top:.6rem;color:#CFE3D8}
+@media (min-width:860px){.pages{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);grid-auto-columns:auto;overflow:visible}}
+
+/* oferta */
+.offer{background:var(--mint);text-align:center}
+.offer h2{text-align:center}
+.box{background:var(--white);border:3px solid var(--green);border-radius:8px;max-width:560px;margin:2rem auto 0;padding:clamp(1.6rem,5vw,2.4rem);text-align:left}
+.box .price{text-align:center;padding-bottom:1.4rem;border-bottom:1px solid var(--line)}
+.box .price .tag{font-weight:600;color:var(--muted)}
+.box .price .big{font-family:var(--display);font-weight:800;font-size:clamp(5rem,22vw,7rem);line-height:.95;color:var(--green)}
+.box .price .big small{font-size:.38em;vertical-align:.9em;margin-right:.1em}
+.box .price .once{color:var(--muted);font-weight:500}
+.inc{list-style:none;margin:1.4rem 0 1.8rem;display:grid;gap:.7rem}
+.inc li{display:flex;gap:.7rem;font-weight:500}
+.inc svg{flex:none;margin-top:.3rem}
+.box .cta{width:100%}
+.box .micro{text-align:center;color:var(--muted)}
+.safe{margin-top:1.6rem;color:var(--muted);font-size:.95rem}
+
+/* garantia */
+.guarantee{background:var(--white)}
+.guarantee .row{display:grid;gap:1.4rem;align-items:center}
+.seal{width:130px;height:130px;border-radius:50%;background:var(--green);color:var(--white);display:grid;place-content:center;text-align:center;font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.9;border:6px solid var(--orange)}
+.seal b{font-size:3.4rem;color:var(--orange)}
+.seal span{font-size:1.15rem}
+@media (min-width:760px){.guarantee .row{grid-template-columns:auto 1fr;gap:2.4rem}}
+
+/* faq */
+.faq{background:var(--white);border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-of-type{border-top:2px solid var(--ink);margin-top:2rem}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:1.15rem 0;font-weight:600;font-size:1.12rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--display);font-weight:800;font-size:2rem;line-height:1;color:var(--orange);flex:none}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{padding:0 0 1.2rem;color:var(--muted);max-width:66ch}
+
+/* final */
+.final{background:var(--green);color:var(--white);text-align:center}
+.final h2{color:var(--white);font-size:clamp(2.6rem,10vw,5.2rem);text-align:center}
+.final p{color:#DDEBE3;margin:1rem auto 2rem;max-width:34em}
+.final .cta{max-width:520px;margin-inline:auto}
+.final .micro{color:#CFE3D8}
+
+footer{background:var(--green-dark);color:#9FB8AB;font-size:.85rem;padding-block:2.2rem}
+footer p+p{margin-top:.9rem}
+footer a{color:#CFE3D8}
+
+/* barra fixa mobile */
+.sticky{position:fixed;inset:auto 0 0 0;z-index:20;background:var(--green-dark);padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));display:flex;align-items:center;gap:.9rem;transform:translateY(110%);transition:transform .25s;box-shadow:0 -8px 24px rgba(0,0,0,.25)}
+.sticky.show{transform:none}
+.sticky .p{color:var(--white);font-family:var(--display);font-weight:800;font-size:1.9rem;line-height:1;white-space:nowrap}
+.sticky .p small{display:block;font-family:var(--body);font-weight:500;font-size:.72rem;color:#BBD2C6}
+.sticky .cta{flex:1;font-size:1.2rem;padding:.85rem .8rem;box-shadow:0 4px 0 #B84A00}
+@media (min-width:860px){.sticky{display:none}body{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticky,.cta{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="topbar">Oferta de lançamento: <strong>R$ 29,90</strong>. O preço pode voltar ao valor normal a qualquer momento.</div>
+
+<header class="hero">
+  <div class="wrap grid">
+    <div>
+      <h1><span>Exausto.</span><span>Inchado.</span><span>Sem energia.</span></h1>
+      <p class="sub">O <b>Protocolo Desinflama 7X</b> é um e-book em PDF com o passo a passo de 7 pilares para virar a chave do corpo e da mente: cardápio de 30 dias com comida barata de mercado, treino, sono, hidratação e checklist.</p>
+      <div class="price-line"><span class="now">R$ 29,90</span><span class="tag">pagamento único, preço de lançamento</span></div>
+      <a class="cta" data-cta href="https://pay.cakto.com.br/3btmmya_1409485" rel="noopener">Quero o protocolo agora</a>
+      <p class="micro">Compra segura pela Cakto. Garantia de 7 dias.</p>
+      <ul class="ticks" style="margin-top:1.8rem">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FF6B00"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#06271D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>44 páginas, acesso imediato depois do pagamento</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FF6B00"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#06271D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Cardápio de 30 dias com ovo, feijão, frango e sardinha</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FF6B00"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#06271D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Checklist para imprimir quantas vezes quiser</li>
+      </ul>
+    </div>
+    <div class="book">
+      <img src="images/pag-capa.jpg" width="760" height="1075" alt="Capa do e-book Protocolo Desinflama 7X">
+      <div class="badge"><small>E-book PDF</small>44 páginas</div>
+    </div>
+  </div>
+</header>
+
+<div class="facts">
+  <ul class="wrap">
+    <li>7 pilares</li>
+    <li>Cardápio de 30 dias</li>
+    <li>Treino em casa ou academia</li>
+    <li>Checklist imprimível</li>
+  </ul>
+</div>
+
+<section class="for-you">
+  <div class="wrap">
+    <h2>Esse e-book é para você se:</h2>
+    <ul class="pain">
+      <li>Você acorda cansado, mesmo depois de uma noite inteira na cama.</li>
+      <li>Sente a barriga estufada e o corpo pesado quase todo dia.</li>
+      <li>Vive com a cabeça nublada e sem foco para o que importa.</li>
+      <li>Já tentou dieta e treino, mas nunca soube exatamente o que fazer, nem por quanto tempo.</li>
+      <li>Quer um método que caiba no bolso, sem ingrediente caro nem suplemento mágico.</li>
+    </ul>
+    <p class="turn">Chega de tentar tudo ao mesmo tempo, sem plano.</p>
+    <p class="lead">O protocolo junta os 7 hábitos que mais pesam na sua energia em um passo a passo único, com tabelas, receitas e um checklist para você seguir dia após dia.</p>
+  </div>
+</section>
+
+<section class="pillars">
+  <div class="wrap">
+    <h2>Os 7 pilares do protocolo</h2>
+    <ol class="pl">
+      <li><h3>Desparasitação</h3><p>Hábitos, higiene e alimentos de apoio para cuidar do intestino, e quando procurar exame e médico.</p></li>
+      <li><h3>Rotina de sono</h3><p>Ritual de 30 minutos, tabela de horário e plano de 14 dias para dormir melhor e acordar com mais energia.</p></li>
+      <li><h3>Cardápio de 30 dias</h3><p>Café, almoço, lanche e jantar com comida de mercado, 7 receitas baratas e lista de compras semanal.</p></li>
+      <li><h3>Rotina de treino</h3><p>Treino de força em casa ou na academia, com progressão de 4 semanas e treino expresso de 15 minutos.</p></li>
+      <li><h3>Vitaminas e energia</h3><p>O que cada nutriente faz, onde encontrar na comida do dia a dia e como usar suplemento com responsabilidade.</p></li>
+      <li><h3>Controle de cortisol</h3><p>Respiração, pausas e um plano de 7 dias para baixar o estresse que trava sua energia e seu sono.</p></li>
+      <li><h3>Hidratação e chás</h3><p>Meta de 40 ml de água por kg, ritual de água com limão e chia, eletrólito caseiro e chás para cada hora do dia.</p></li>
+      <li class="bonus"><h3>Bônus: checklist de 30 dias</h3><p>Folha para imprimir quantas vezes quiser e acompanhar sua evolução nos próximos meses.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="menu">
+  <div class="wrap">
+    <h2>Cardápio de 30 dias feito para o seu bolso</h2>
+    <p class="lead">Arroz, feijão, ovo, frango, sardinha, moela, cuscuz, aveia e banana. Comida boa, com proteína de qualidade, que você acha em qualquer mercado.</p>
+    <div class="mosaic">
+      <img src="images/cardapio_cafe.jpg" width="640" height="480" loading="lazy" alt="Café da manhã com ovos mexidos, tapioca e banana">
+      <img src="images/cardapio_almoco.jpg" width="640" height="480" loading="lazy" alt="Almoço com arroz, feijão, frango e salada">
+      <img src="images/cardapio_lanche.jpg" width="640" height="480" loading="lazy" alt="Lanche com iogurte, aveia, banana e ovos cozidos">
+      <img src="images/cardapio_jantar.jpg" width="640" height="480" loading="lazy" alt="Jantar leve com sopa de legumes e omelete">
+    </div>
+    <ul class="chips">
+      <li>Lista de compras semanal</li>
+      <li>7 receitas simples</li>
+      <li>Porções pela mão, sem balança</li>
+      <li>Trocas rápidas</li>
+      <li>Cardápio de emergência de 15 minutos</li>
+    </ul>
+  </div>
+</section>
+
+<section class="preview">
+  <div class="wrap">
+    <h2>Veja por dentro</h2>
+    <p class="lead">Tabelas claras, passo a passo e nada de enrolação.</p>
+    <div class="pages">
+      <figure><img src="images/pag-pilar3.jpg" width="760" height="1075" loading="lazy" alt="Página de abertura do Pilar 3, Cardápio 30 Dias"><figcaption>Pilar 3: cardápio de 30 dias</figcaption></figure>
+      <figure><img src="images/pag-cardapio.jpg" width="760" height="1075" loading="lazy" alt="Tabelas do cardápio dia a dia"><figcaption>Cardápio dia a dia</figcaption></figure>
+      <figure><img src="images/pag-pilar7.jpg" width="760" height="1075" loading="lazy" alt="Página de abertura do Pilar 7, Hidratação"><figcaption>Pilar 7: hidratação e chás</figcaption></figure>
+      <figure><img src="images/pag-checklist.jpg" width="760" height="1075" loading="lazy" alt="Checklist de 30 dias para imprimir"><figcaption>Checklist para imprimir</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="offer" id="comprar">
+  <div class="wrap">
+    <h2>Comece hoje por menos que um lanche</h2>
+    <div class="box">
+      <div class="price">
+        <div class="tag">Preço promocional de lançamento</div>
+        <div class="big"><small>R$</small>29,90</div>
+        <div class="once">pagamento único, sem mensalidade</div>
+      </div>
+      <ul class="inc">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0A3B2C"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>E-book completo com os 7 pilares (44 páginas em PDF)</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0A3B2C"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Cardápio de 30 dias, receitas e lista de compras</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0A3B2C"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Treinos para casa e academia com ficha de registro</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0A3B2C"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Bônus: checklist de 30 dias para imprimir sem limite</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#0A3B2C"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Acesso imediato depois da confirmação do pagamento</li>
+      </ul>
+      <a class="cta" data-cta href="https://pay.cakto.com.br/3btmmya_1409485" rel="noopener">Quero o protocolo por R$ 29,90</a>
+      <p class="micro">Garantia de 7 dias. Compra segura pela Cakto.</p>
+    </div>
+  </div>
+</section>
+
+<section class="guarantee">
+  <div class="wrap row">
+    <div class="seal" aria-hidden="true"><b>7</b><span>dias de<br>garantia</span></div>
+    <div>
+      <h2>Garantia de 7 dias</h2>
+      <p class="lead">Leia o e-book, aplique a primeira semana e, se achar que não é para você, peça o reembolso em até 7 dias após a compra. Você recebe 100% do valor de volta, sem burocracia.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Como eu recebo o material?</summary><p>Assim que o pagamento for confirmado, você recebe o acesso ao PDF pela Cakto, no e-mail usado na compra. Você pode ler no celular, no computador ou imprimir.</p></details>
+    <details><summary>Preciso ir à academia?</summary><p>Não. O treino para iniciantes é feito em casa, com mochila, galão de água e cadeira. Quem já treina encontra também uma rotina para a academia.</p></details>
+    <details><summary>Os alimentos são caros?</summary><p>Não. O cardápio foi montado com comida de mercado: arroz, feijão, ovo, frango, sardinha, carne moída, moela, cuscuz, aveia, banana e verduras da época. Tem lista de compras e trocas para economizar.</p></details>
+    <details><summary>Em quanto tempo vou ver resultado?</summary><p>Depende de cada pessoa, da rotina e da constância. Muita gente relata mais disposição e menos sensação de inchaço nas primeiras semanas, mas não prometemos resultado específico.</p></details>
+    <details><summary>Isso substitui consulta com médico ou nutricionista?</summary><p>Não. O material é educativo e não prescreve remédio. Se você está grávida, amamentando, tem alguma doença ou usa medicamento contínuo, converse com seu médico antes de mudar alimentação, treino ou usar suplementos.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. É só pedir o reembolso pela Cakto dentro do prazo e devolvemos o valor integral.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>2027 começa agora</h2>
+    <p>Daqui a 30 dias você vai estar de qualquer jeito. A diferença é saber o que fez nesse tempo. Comece o protocolo hoje.</p>
+    <a class="cta" data-cta href="https://pay.cakto.com.br/3btmmya_1409485" rel="noopener">Quero o protocolo por R$ 29,90</a>
+    <p class="micro">Pagamento único. Garantia de 7 dias.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Aviso importante:</strong> o Protocolo Desinflama 7X é um material educativo e informativo sobre hábitos de vida, alimentação e rotina. Não substitui consulta, diagnóstico ou tratamento médico, nutricional ou psicológico, e não prescreve medicamentos. Os resultados variam de pessoa para pessoa e dependem de constância, histórico de saúde e contexto de vida. Procure sempre um profissional de saúde antes de mudar sua alimentação, iniciar atividade física ou usar suplementos.</p>
+    <p>Este site não é afiliado ao Facebook, Instagram, Google ou TikTok. Pagamento processado pela Cakto.</p>
+    <p>© <span id="y">2026</span> Protocolo Desinflama 7X. Todos os direitos reservados. <a href="#">Termos de uso</a> &nbsp;|&nbsp; <a href="#">Política de privacidade</a> &nbsp;|&nbsp; <a href="mailto:contato@seudominio.com.br">contato@seudominio.com.br</a></p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" aria-label="Comprar">
+  <div class="p"><small>Lançamento</small>R$ 29,90</div>
+  <a class="cta" data-cta href="https://pay.cakto.com.br/3btmmya_1409485" rel="noopener">Quero o protocolo</a>
+</div>
+
+<script>
+  /* ====== CONFIGURE AQUI ====== */
+  var CHECKOUT_URL = "https://pay.cakto.com.br/3btmmya_1409485";
+  /* ============================ */
+
+  (function () {
+    // Mantém as UTMs dos anúncios no link de checkout (útil para rastrear campanhas)
+    var url = CHECKOUT_URL;
+    if (location.search) {
+      url += (url.indexOf("?") > -1 ? "&" : "?") + location.search.replace(/^\?/, "");
+    }
+    document.querySelectorAll("[data-cta]").forEach(function (a) { a.href = url; });
+
+    document.getElementById("y").textContent = new Date().getFullYear();
+
+    // Barra fixa aparece depois do primeiro botão e some na seção de oferta
+    var bar = document.getElementById("sticky");
+    var hero = document.querySelector(".hero .cta");
+    var offer = document.getElementById("comprar");
+    if ("IntersectionObserver" in window) {
+      var heroOut = false, offerIn = false;
+      function update() { bar.classList.toggle("show", heroOut && !offerIn); }
+      new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; update(); }).observe(hero);
+      new IntersectionObserver(function (e) { offerIn = e[0].isIntersecting; update(); }, { threshold: 0.25 }).observe(offer);
+    } else { bar.classList.add("show"); }
+  })();
+</script>
+</body>
+</html>
