@@ -38,7 +38,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;font-synthesis:none}
-body{font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.55;font-size:1.0625rem;overflow-x:hidden;padding-bottom:84px}
+body{font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.55;font-size:1.0625rem;overflow-x:hidden}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
@@ -169,14 +169,7 @@ footer{background:var(--green-dark);color:#9FB8AB;font-size:.85rem;padding-block
 footer p+p{margin-top:.9rem}
 footer a{color:#CFE3D8}
 
-/* barra fixa mobile */
-.sticky{position:fixed;inset:auto 0 0 0;z-index:20;background:var(--green-dark);padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));display:flex;align-items:center;gap:.9rem;transform:translateY(110%);transition:transform .25s;box-shadow:0 -8px 24px rgba(0,0,0,.25)}
-.sticky.show{transform:none}
-.sticky .p{color:var(--white);font-family:var(--display);font-weight:800;font-size:1.9rem;line-height:1;white-space:nowrap}
-.sticky .p small{display:block;font-family:var(--body);font-weight:500;font-size:.72rem;color:#BBD2C6}
-.sticky .cta{flex:1;font-size:1.2rem;padding:.85rem .8rem;box-shadow:0 4px 0 #B84A00}
-@media (min-width:860px){.sticky{display:none}body{padding-bottom:0}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticky,.cta{transition:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
 </style>
 </head>
 <body>
@@ -338,10 +331,6 @@ footer a{color:#CFE3D8}
   </div>
 </footer>
 
-<div class="sticky" id="sticky" aria-label="Comprar">
-  <div class="p"><small>Lançamento</small>R$ 29,90</div>
-  <a class="cta" data-cta href="https://pay.cakto.com.br/3btmmya_1409485" rel="noopener">Quero o protocolo</a>
-</div>
 
 <script>
   /* ====== CONFIGURE AQUI ====== */
@@ -358,16 +347,6 @@ footer a{color:#CFE3D8}
 
     document.getElementById("y").textContent = new Date().getFullYear();
 
-    // Barra fixa aparece depois do primeiro botão e some na seção de oferta
-    var bar = document.getElementById("sticky");
-    var hero = document.querySelector(".hero .cta");
-    var offer = document.getElementById("comprar");
-    if ("IntersectionObserver" in window) {
-      var heroOut = false, offerIn = false;
-      function update() { bar.classList.toggle("show", heroOut && !offerIn); }
-      new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; update(); }).observe(hero);
-      new IntersectionObserver(function (e) { offerIn = e[0].isIntersecting; update(); }, { threshold: 0.25 }).observe(offer);
-    } else { bar.classList.add("show"); }
   })();
 </script>
 </body>
